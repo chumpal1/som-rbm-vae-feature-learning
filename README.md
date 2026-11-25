@@ -2,8 +2,6 @@
 
 How much useful structure can three classic unsupervised models pull out of Fashion-MNIST without seeing a single label? Each one compresses 784-pixel images into a learned representation, and the representations are scored by how well standard classifiers do on top of them.
 
-Built for **MET CS 788** at Boston University.
-
 ## Pipeline
 
 ```
